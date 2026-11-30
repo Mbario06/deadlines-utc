@@ -369,6 +369,31 @@
 <script>
 const DEADLINES = [
   {
+  "id": "inf2-t4a-devoir-2dec-a26",
+  "title": "INF2 — devoir du groupe T4A à rendre",
+  "date": "2026-12-02",
+  "time": "10:15",
+  "category": "INF2",
+  "description": "Source : notification Moodle du 27 novembre 2026. Le devoir « Group T4 en semaine A » (145634) est à rendre le mercredi 2 décembre à 10:15 (Europe/Paris) ; cette dernière modification remplace le 2 novembre. Le groupe personnel INF2 T4A est confirmé par le mail UTC « vos inscriptions » du 3 septembre ; il est distinct du TD D5. Rappel privé existant créé le 29 novembre, relu le 30 novembre : alertes 24 h et 2 h avant, aucun doublon créé. Son bloc de cinq minutes est un rappel, pas une durée de devoir. Aucun dépôt exécuté. Source : https://mail.google.com/mail/u/0/#all/1a21d82f9bb7f403 .",
+  "tasks": [
+    {
+      "id": "inf2-t4a-devoir-2dec-groupe",
+      "label": "Groupe T4A et rappel Google Agenda vérifiés",
+      "done": true
+    },
+    {
+      "id": "inf2-t4a-devoir-2dec-consignes",
+      "label": "Vérifier sur Moodle les consignes du devoir 145634 et préparer le fichier final",
+      "done": false
+    },
+    {
+      "id": "inf2-t4a-devoir-2dec-depot",
+      "label": "Déposer le devoir sur Moodle avant le 2 décembre à 10:15 ; aucun dépôt effectué par l’assistant",
+      "done": false
+    }
+  ]
+},
+  {
     "id": "ed04-rattrapage-2026-11-19",
     "title": "ED04 — rattrapage à 10:15, BF A314",
     "date": "2026-11-19",
@@ -651,20 +676,50 @@ const DEADLINES = [
   },
 
   {
-    id: 'erasmus-p27-dossier-portugal',
-    title: 'Erasmus+ P27 Portugal — dépôt obligatoire du dossier',
-    date: '2026-11-20',
-    time: '15:30',
-    category: 'International',
-    description: 'Source : Mathilde Depretz, email du 12 octobre 2026. Dossier Erasmus+ obligatoire pour le départ au Portugal ; son absence peut annuler la mobilité. Dépôt en mains propres au <strong>bureau G206, BF</strong> : 13 novembre puis du 16 au 20 novembre, uniquement aux horaires annoncés. Dernière limite : <strong>vendredi 20 novembre à 15:30</strong> (Europe/Paris). Le 13 et le 20 : 09:00–12:30 et 14:00–15:30 ; les 16 et 18 : 09:00–12:30 et 14:00–16:30 ; le 17 : 09:00–12:30 et 14:00–17:30 ; le 19 : 10:30–12:30 et 14:00–16:30. Contrat rempli sur ordinateur, imprimé en recto sans agrafes, signature manuscrite originale page 9 ; copie CEAM OU confirmation de commande CEAM (accord explicite de Mathilde Depretz du 12 novembre, mail 1a1cf36df9a58862), puis copie CEAM dès réception ; RIB à son nom en A4, deux exemplaires. Utiliser la boîte universitaire pour les prochains échanges. Ensuite, transmettre à Mathilde les pièces restantes dès réception : OLA unique signé par étudiant, responsable UTC puis partenaire avant le départ ; acceptation du partenaire et calendrier académique si nécessaire. Exception postale uniquement en cas d’impossibilité de venir, après information par email, en respectant la limite postale annoncée. Trois PDF et checklist déjà classés ; rappel existant vérifié, aucun doublon créé. Aucune signature ni aucun dépôt vérifiés. <strong>Thomas Deshais confirme le 19 novembre avoir validé les modules dans l’ENT ; tableau B de l’OLA : une seule ligne « Mobility Window Spring 30 YES ».</strong> Reporter cette ligne dans l’unique OLA existant après contrôle des colonnes ; aucune soumission ni signature exécutée. Source : https://mail.google.com/mail/u/0/#all/1a1f32107cf6c214 . Mathilde Depretz rappelle le 19 novembre le dépôt final en G206, sans report ni rattrapage ; dernier créneau le 20 novembre à 15:30. Source : https://mail.google.com/mail/u/0/#all/1a1f353e51346e8f . Rappel Calendar et checklist relus le 20 novembre ; complément vérifié de nouveau et publié le 23 novembre. <strong>Mise à jour IPVC du 23 octobre 2026 : les procédures du semestre 2 ne sont pas encore ouvertes ; le partenaire transmettra les instructions dès leur ouverture. Aucune date limite de candidature partenaire annoncée. Le compte MobilidadeNet est déjà activé selon le message envoyé le 22 octobre. Nouvelle réponse IPVC du 3 novembre : attendre leur email de procédures ; aucune échéance individuelle confirmée. Ne pas créer de seconde candidature ni relancer pour un accès avant les instructions. Cette attente ne modifie pas le dépôt du dossier Erasmus+ UTC au 20 novembre à 15:30.</strong>',
-    tasks: [
-      { id: 'erasmus-p27-pdf', label: 'Contrat, aide et charte Erasmus classés localement ; rappel existant vérifié', done: true },
-      { id: 'erasmus-p27-contrat', label: 'Compléter le contrat sans inventer les dates ; imprimer en recto, sans agrafes, puis signer page 9 après vérification', done: false },
-      { id: 'erasmus-p27-pieces', label: 'Réunir la copie CEAM ou sa confirmation de commande acceptée le 12 novembre, puis fournir la CEAM à réception ; deux RIB A4 ; lire la charte', done: false },
-      { id: 'erasmus-p27-depot', label: 'Déposer le dossier complet en G206 aux horaires autorisés, au plus tard le 20 novembre à 15:30', done: false },
-      { id: 'erasmus-p27-restants', label: 'Préparer OLA signé, acceptation partenaire et calendrier académique ; aucun envoi sans validation', done: false },
-    ]
-  },
+  "id": "erasmus-p27-dossier-portugal",
+  "title": "Erasmus+ P27 Portugal — dépôt obligatoire du dossier",
+  "date": "2026-11-20",
+  "time": "15:30",
+  "category": "International",
+  "description": "Source : Mathilde Depretz, email du 12 octobre 2026. Dossier Erasmus+ obligatoire pour le départ au Portugal ; son absence peut annuler la mobilité. Dépôt en mains propres au <strong>bureau G206, BF</strong> : 13 novembre puis du 16 au 20 novembre, uniquement aux horaires annoncés. Dernière limite : <strong>vendredi 20 novembre à 15:30</strong> (Europe/Paris). Le 13 et le 20 : 09:00–12:30 et 14:00–15:30 ; les 16 et 18 : 09:00–12:30 et 14:00–16:30 ; le 17 : 09:00–12:30 et 14:00–17:30 ; le 19 : 10:30–12:30 et 14:00–16:30. Contrat rempli sur ordinateur, imprimé en recto sans agrafes, signature manuscrite originale page 9 ; copie CEAM OU confirmation de commande CEAM (accord explicite de Mathilde Depretz du 12 novembre, mail 1a1cf36df9a58862), puis copie CEAM dès réception ; RIB à son nom en A4, deux exemplaires. Utiliser la boîte universitaire pour les prochains échanges. Ensuite, transmettre à Mathilde les pièces restantes dès réception : OLA unique signé par étudiant, responsable UTC puis partenaire avant le départ ; acceptation du partenaire et calendrier académique si nécessaire. Exception postale uniquement en cas d’impossibilité de venir, après information par email, en respectant la limite postale annoncée. Trois PDF et checklist déjà classés ; rappel existant vérifié, aucun doublon créé. Aucune signature ni aucun dépôt vérifiés. <strong>Thomas Deshais confirme le 19 novembre avoir validé les modules dans l’ENT ; tableau B de l’OLA : une seule ligne « Mobility Window Spring 30 YES ».</strong> Reporter cette ligne dans l’unique OLA existant après contrôle des colonnes ; aucune soumission ni signature exécutée. Source : https://mail.google.com/mail/u/0/#all/1a1f32107cf6c214 . Mathilde Depretz rappelle le 19 novembre le dépôt final en G206, sans report ni rattrapage ; dernier créneau le 20 novembre à 15:30. Source : https://mail.google.com/mail/u/0/#all/1a1f353e51346e8f . Rappel Calendar et checklist relus le 20 novembre ; complément vérifié de nouveau et publié le 23 novembre. <strong>Mise à jour IPVC du 23 octobre 2026 : les procédures du semestre 2 ne sont pas encore ouvertes ; le partenaire transmettra les instructions dès leur ouverture. Aucune date limite de candidature partenaire annoncée. Le compte MobilidadeNet est déjà activé selon le message envoyé le 22 octobre. Nouvelle réponse IPVC du 3 novembre : attendre leur email de procédures ; aucune échéance individuelle confirmée. Ne pas créer de seconde candidature ni relancer pour un accès avant les instructions. Cette attente ne modifie pas le dépôt du dossier Erasmus+ UTC au 20 novembre à 15:30.</strong> <strong>Consignes bourses du 25 novembre :</strong> participation obligatoire à une future réunion Zoom et questionnaires inclusion/mobilité verte à remplir à réception ; date et liens non encore annoncés. La bourse Erasmus+ n’est pas automatique ; décision du comité après les formalités de début de séjour, puis versements de 80 % et 20 % sous conditions. Le mail collectif ne prouve pas la réception du dossier individuel. <strong>Mermoz : Adèle Doublet confirme le 26 novembre l’éligibilité du séjour, qui valide une compétence obligatoire ; candidature à transmettre dans les délais, mais aucune date précise ni liste de pièces dans cet échange.</strong> Cette confirmation remplace la demande antérieure de justification du caractère obligatoire. Aucune nouvelle limite inventée, candidature non envoyée. Sources : mails 1a211c7bbf65fd80, 1a2172f3bfc560b2 et 1a2178a8134a00ec ; réconciliation du 30 novembre 2026.",
+  "tasks": [
+    {
+      "id": "erasmus-p27-pdf",
+      "label": "Contrat, aide et charte Erasmus classés localement ; rappel existant vérifié",
+      "done": true
+    },
+    {
+      "id": "erasmus-p27-contrat",
+      "label": "Compléter le contrat sans inventer les dates ; imprimer en recto, sans agrafes, puis signer page 9 après vérification",
+      "done": false
+    },
+    {
+      "id": "erasmus-p27-pieces",
+      "label": "Réunir la copie CEAM ou sa confirmation de commande acceptée le 12 novembre, puis fournir la CEAM à réception ; deux RIB A4 ; lire la charte",
+      "done": false
+    },
+    {
+      "id": "erasmus-p27-depot",
+      "label": "Déposer le dossier complet en G206 aux horaires autorisés, au plus tard le 20 novembre à 15:30",
+      "done": false
+    },
+    {
+      "id": "erasmus-p27-restants",
+      "label": "Préparer OLA signé, acceptation partenaire et calendrier académique ; aucun envoi sans validation",
+      "done": false
+    },
+    {
+      "id": "erasmus-p27-bourses-reunion",
+      "label": "Attendre la convocation Zoom obligatoire et les questionnaires inclusion/mobilité verte ; date non annoncée",
+      "done": false
+    },
+    {
+      "id": "erasmus-p27-mermoz-candidature",
+      "label": "Préparer Mermoz après confirmation d’éligibilité ; vérifier délai interne et pièces avant toute candidature",
+      "done": false
+    }
+  ]
+},
   {
     id: 'inf2-median-6nov-a26',
     title: 'INF2 — examen médian reprogrammé au 6 novembre',
